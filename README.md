@@ -85,7 +85,7 @@ is unavailable.
 - Guest session must be **X11**; the tool talks to the X server via `xkbcomp`.
 - The keycode table targets **ISO** Mac keyboards (the extra `<>` key). ANSI
   keyboards work too — the ISO-only entries are simply unused.
-- Don't configure a layout switcher *inside* the guest (XFCE keyboard plugin,
+- Don't configure a layout switcher *inside* the guest (Xfce keyboard plugin,
   grp-toggle options) — it would fight the sync.
 - Pairs well with a wrong-layout fixer on the Mac side (e.g.
   [RuSwitcher](https://github.com/rashn/RuSwitcher) or Punto Switcher):
