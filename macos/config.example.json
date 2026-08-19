@@ -1,0 +1,10 @@
+{
+  "vmName": "Kali Linux",
+  "guestHome": "/home/user",
+  "mapping": [
+    { "suffix": "RussianWin",        "keymap": "mac_ruwin", "fallback": "-layout ru" },
+    { "suffix": "Russian-Phonetic",  "keymap": "mac_phon",  "fallback": "-layout ru -variant phonetic" },
+    { "suffix": "Swedish-Pro",       "keymap": "mac_se",    "fallback": "-layout se" },
+    { "suffix": "ABC",               "fallback": "-layout us" }
+  ]
+}
